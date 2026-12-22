@@ -1,5 +1,7 @@
 # AMOK EQUIPMENT AS — Enterprise Financial Intelligence & Modeling Suite
 
+> **Independent portfolio build.** Not commissioned by, affiliated with or endorsed by AMOK Equipment AS. Figures are for demonstration only. Part of the [data_frank portfolio](https://frank-ellingsen.github.io/datafrank.github.io/).
+
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![SQLite 3 WAL](https://img.shields.io/badge/SQLite-WAL--Mode-green.svg)](https://www.sqlite.org/)
 [![Power BI PBIP](https://img.shields.io/badge/Power%20BI-PBIP%20Dev%20Mode-yellow.svg)](https://powerbi.microsoft.com/)
